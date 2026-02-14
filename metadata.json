@@ -1,0 +1,9 @@
+{
+  "name": "Seham Luxury Marketplace",
+  "description": "A high-end feminine e-commerce marketplace featuring AI-driven product generation, brand identity design, and global commerce systems.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
